@@ -13,6 +13,7 @@ void daftarMenu () {
     cout << "5. Es teh " << endl;
     cout << "6. Udang Keju " << endl;
     cout << "=========================================================" << endl;
+    
     cout << "=====================Daftar Harga========================" << endl;
 }
 void cetakMenu (int harga[], int size) {
